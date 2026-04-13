@@ -4,7 +4,7 @@
 [![Python](https://img.shields.io/badge/Python-3.11+-green.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.8+-red.svg)](https://pytorch.org/)
 
-[English](README.md) | **Русский** | [Қазақша](README.kk.md)
+[Қазақша](README.kk.md) | [English](README.md)  | **Русский**
 
 ## 📖 О проекте
 
