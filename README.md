@@ -8,9 +8,15 @@
 
 ## 📖 About
 
+> **This is a simplified, beginner-friendly adaptation of Sebastian Raschka's book [Build a Large Language Model (From Scratch)](https://amzn.to/4fqvn0D), translated into Kazakh and Russian.**
+>
+> - Original repository: [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)
+> - Video tutorials: [Sebastian Raschka on YouTube](https://www.youtube.com/@SebastianRaschka)
+> - Book: [Build a Large Language Model (From Scratch)](https://amzn.to/4fqvn0D)
+
 **LLM from Scratch** is an educational, hands-on project demonstrating how to build Large Language Models (LLMs) from first principles. This project provides a complete, step-by-step implementation of a GPT-like architecture, progressing from basic text processing to model training and fine-tuning.
 
-This project helps understand the inner workings of modern language models by building a GPT-like architecture from the ground up.
+This project helps understand the inner workings of modern language models by building a GPT-like architecture from the ground up. The content is intentionally simplified and restructured to make it more accessible to beginners, with explanations in Kazakh and Russian.
 
 ## 🎯 Key Goals
 
@@ -392,6 +398,7 @@ This project is distributed under the Apache 2.0 License. See [LICENSE](LICENSE)
 
 ## 🙏 Acknowledgments
 
+- **Sebastian Raschka** — original book [Build a Large Language Model (From Scratch)](https://amzn.to/4fqvn0D), [GitHub repo](https://github.com/rasbt/LLMs-from-scratch), and [video tutorials](https://www.youtube.com/@SebastianRaschka) that this project is based on
 - [Attention Is All You Need](https://arxiv.org/abs/1706.03762) for the transformer architecture
 - OpenAI for the GPT architecture
 - Microsoft Research for the LoRA technique
